@@ -17,7 +17,7 @@
 </p>
 
 <!-- Quick Status Pills -->
-`📍 Bengaluru, India (Remote Global)` &nbsp;•&nbsp; `⚡ 4+ Yrs Production AI` &nbsp;•&nbsp; `🟢 Open to Senior AI Roles`
+`📍 Bengaluru, India (Remote Global)` &nbsp;•&nbsp; `⚡ 5+ Yrs Production AI` &nbsp;•&nbsp; `🟢 Open to Senior AI Roles`
 
 </div>
 
