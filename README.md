@@ -81,7 +81,18 @@
 
 ### 📊 GitHub Analytics & Activity
 
-These cards summarize **public GitHub data**. GitHub's [native contributions calendar and activity feed](https://github.com/Ashishku1502?tab=overview) are the source of truth for recent activity.
+<p align="center">
+  <a href="https://github.com/Ashishku1502?tab=repositories"><img src="https://img.shields.io/github/repos/Ashishku1502?style=for-the-badge&logo=github&logoColor=10B981&label=Repositories&color=090D16" alt="Repositories" /></a>
+  <a href="https://github.com/Ashishku1502?tab=followers"><img src="https://img.shields.io/github/followers/Ashishku1502?style=for-the-badge&logo=github&logoColor=10B981&label=Followers&color=090D16" alt="Followers" /></a>
+  <a href="https://github.com/Ashishku1502?tab=stars"><img src="https://img.shields.io/badge/Starred_Repositories-090D16?style=for-the-badge&logo=github&logoColor=10B981" alt="Starred repositories" /></a>
+  <a href="https://github.com/Ashishku1502?tab=overview"><img src="https://img.shields.io/badge/Contribution_Calendar-090D16?style=for-the-badge&logo=github&logoColor=10B981" alt="Contribution calendar" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Ashishku1502">
+    <img src="https://github-profile-trophy.vercel.app/?username=Ashishku1502&theme=darkhub&no-bg=true&no-frame=true&row=1&column=7&margin-w=8" alt="GitHub trophies" />
+  </a>
+</p>
 
 <table>
   <tr>
