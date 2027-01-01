@@ -83,26 +83,35 @@
 
 These cards summarize **public GitHub data**. GitHub's [native contributions calendar and activity feed](https://github.com/Ashishku1502?tab=overview) are the source of truth for recent activity.
 
-<div align="center">
-  <a href="https://github.com/Ashishku1502">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Ashishku1502&show_icons=true&include_all_commits=true&bg_color=090D16&title_color=10B981&text_color=E5E7EB&icon_color=10B981&border_color=1F2937" alt="GitHub profile statistics: commits, stars, pull requests, and issues" />
-  </a>
-  <a href="https://github.com/Ashishku1502?tab=overview">
-    <img height="180" src="https://streak-stats.demolab.com/?user=Ashishku1502&background=090D16&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&border=1F2937" alt="GitHub contribution streak" />
-  </a>
-</div>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Ashishku1502">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=Ashishku1502&show_icons=true&include_all_commits=true&bg_color=090D16&title_color=10B981&text_color=E5E7EB&icon_color=10B981&border_color=1F2937" alt="Public GitHub totals: commits, stars, pull requests, and issues" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Ashishku1502">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs?username=Ashishku1502&layout=compact&langs_count=8&bg_color=090D16&title_color=10B981&text_color=E5E7EB&border_color=1F2937" alt="Most-used programming languages across public repositories" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/Ashishku1502?tab=overview">
+        <img width="560" src="https://streak-stats.demolab.com/?user=Ashishku1502&background=090D16&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&border=1F2937" alt="GitHub contribution streak" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/Ashishku1502?tab=overview">
+        <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ashishku1502&bg_color=090D16&color=10B981&line=10B981&point=FFFFFF&area=true&hide_border=true" alt="Public GitHub contribution activity by date" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-<div align="center">
-  <a href="https://github.com/Ashishku1502">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs?username=Ashishku1502&layout=compact&langs_count=8&bg_color=090D16&title_color=10B981&text_color=E5E7EB&border_color=1F2937" alt="Most-used programming languages across public repositories" />
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/Ashishku1502?tab=overview">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ashishku1502&bg_color=090D16&color=10B981&line=10B981&point=FFFFFF&area=true&hide_border=true" alt="GitHub public contribution activity graph" />
-  </a>
-</div>
 ---
 
 <div align="center">
