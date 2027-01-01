@@ -71,7 +71,7 @@
         <li>🛠️ <b>Stack:</b> LangGraph, FastAPI, Next.js, TypeScript, PostgreSQL</li>
       </ul>
       <p align="center">
-        <a href="https://github.com/Ashishku1502/nexus-ai"><b>📂 Source Code</b></a>
+        <a href="https://web-five-pi-xzoztitnik.vercel.app/"><b>🔗 Live Demo</b></a> • <a href="https://github.com/Ashishku1502/nexus-ai"><b>📂 Source Code</b></a>
       </p>
     </td>
   </tr>
