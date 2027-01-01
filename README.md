@@ -75,20 +75,6 @@
       </p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🎙️ Real-Time Voice AI Copilot</h3>
-      <p align="center"><i>Low-latency conversational agent with interruption handling & memory.</i></p>
-      <ul>
-        <li>🎧 Full-duplex WebSockets with Whisper & Gemini</li>
-        <li>💾 Persistent session context via PostgreSQL & Redis</li>
-        <li>🛠️ <b>Stack:</b> NestJS, TypeScript, WebSockets, AWS</li>
-      </ul>
-      <p align="center">
-        <a href="https://ashish-ai-portfolio-static-build.vercel.app/"><b>🌐 Portfolio</b></a> • <a href="https://github.com/Ashishku1502"><b>📂 GitHub</b></a>
-      </p>
-    </td>
-  </tr>
 </table>
 
 ---
